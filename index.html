@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keyboard Shortcut Reference</title>
+<style>
+body{font-family:Arial;background:#f5f3ff;padding:25px}
+main{max-width:650px;margin:auto;background:white;padding:25px;border-radius:12px}
+input{width:100%;padding:13px;box-sizing:border-box;margin:10px 0}
+li{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#ede9fe;padding:13px;margin:8px 0;border-radius:7px}
+kbd{background:#ddd6fe;padding:6px 10px;border-radius:5px;white-space:nowrap}
+small{color:#64748b}
+</style>
+</head>
+<body>
+<main>
+<h1>Keyboard Shortcut Reference</h1>
+<p>Search useful computer keyboard shortcuts.</p>
+<input id="search" placeholder="Search shortcuts or actions...">
+<p id="count"></p>
+<ul id="list"></ul>
+</main>
+<script>
+const shortcuts=[
+{action:"Copy",keys:"Ctrl + C",category:"Editing"},
+{action:"Paste",keys:"Ctrl + V",category:"Editing"},
+{action:"Cut",keys:"Ctrl + X",category:"Editing"},
+{action:"Undo",keys:"Ctrl + Z",category:"Editing"},
+{action:"Redo",keys:"Ctrl + Y",category:"Editing"},
+{action:"Select All",keys:"Ctrl + A",category:"Editing"},
+{action:"Save",keys:"Ctrl + S",category:"File"},
+{action:"Print",keys:"Ctrl + P",category:"File"},
+{action:"Find",keys:"Ctrl + F",category:"Navigation"},
+{action:"New Tab",keys:"Ctrl + T",category:"Browser"},
+{action:"Close Tab",keys:"Ctrl + W",category:"Browser"},
+{action:"Refresh Page",keys:"Ctrl + R",category:"Browser"},
+{action:"Reopen Closed Tab",keys:"Ctrl + Shift + T",category:"Browser"},
+{action:"Open Developer Tools",keys:"F12",category:"Development"},
+{action:"Switch Applications",keys:"Alt + Tab",category:"System"}
+];
+
+const search=document.getElementById("search");
+const list=document.getElementById("list");
+const count=document.getElementById("count");
+
+function render(){
+const query=search.value.trim().toLowerCase();
+const filtered=shortcuts.filter(item=>
+(item.action+" "+item.keys+" "+item.category)
+.toLowerCase().includes(query)
+);
+list.innerHTML="";
+count.textContent="Showing "+filtered.length+" of "+shortcuts.length+" shortcuts";
+
+filtered.forEach(item=>{
+const li=document.createElement("li");
+const details=document.createElement("span");
+details.textContent=item.action+" ";
+const category=document.createElement("small");
+category.textContent=item.category;
+const key=document.createElement("kbd");
+key.textContent=item.keys;
+details.append(category);
+li.append(details,key);
+list.append(li);
+});
+}
+search.addEventListener("input",render);
+render();
+</script>
+</main>
+</body>
+</html>
