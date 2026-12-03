@@ -10,3 +10,5 @@ A simple reference tool for useful keyboard shortcuts.
 
 ## Purpose
 To help users learn keyboard shortcuts.
+## Usage
+Browse useful keyboard shortcuts to make everyday computer tasks easier.
