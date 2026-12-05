@@ -12,3 +12,5 @@ A simple reference tool for useful keyboard shortcuts.
 To help users learn keyboard shortcuts.
 ## Usage
 Browse useful keyboard shortcuts to make everyday computer tasks easier.
+## Project Goals
+Help users discover useful keyboard shortcuts.
