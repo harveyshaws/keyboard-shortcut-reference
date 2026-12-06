@@ -14,3 +14,6 @@ To help users learn keyboard shortcuts.
 Browse useful keyboard shortcuts to make everyday computer tasks easier.
 ## Project Goals
 Help users discover useful keyboard shortcuts.
+## Key Benefits
+- Convenient shortcut reference
+- Faster keyboard navigation
