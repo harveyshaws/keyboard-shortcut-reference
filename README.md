@@ -17,3 +17,5 @@ Help users discover useful keyboard shortcuts.
 ## Key Benefits
 - Convenient shortcut reference
 - Faster keyboard navigation
+## Future Improvements
+- Add operating system filters.
