@@ -19,3 +19,5 @@ Help users discover useful keyboard shortcuts.
 - Faster keyboard navigation
 ## Future Improvements
 - Add operating system filters.
+## Usage Tips
+Check shortcuts for your operating system.
