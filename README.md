@@ -21,3 +21,5 @@ Help users discover useful keyboard shortcuts.
 - Add operating system filters.
 ## Usage Tips
 Check shortcuts for your operating system.
+## Maintenance Notes
+Keep keyboard shortcut information accurate.
